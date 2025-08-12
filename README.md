@@ -1,99 +1,38 @@
-\# 🌸 Iris Flower Classification (SVM)
+# MNIST Digit Classification with TensorFlow/Keras
 
+This project trains a simple neural network to classify handwritten digits from the MNIST dataset.  
+It uses TensorFlow and Keras for model building and Matplotlib for visualizing training progress.
 
+## Dataset
 
-This is a simple machine learning project that classifies Iris flowers into 3 species using the \*\*Support Vector Machine (SVM)\*\* algorithm from scikit-learn.
+- MNIST: 70,000 grayscale images of handwritten digits (28x28 pixels), labeled 0–9.
+- 60,000 training images, 10,000 test images.
 
+## Model Architecture
 
+- Flatten layer (28x28 → 784)
+- Dense (128 neurons, ReLU activation)
+- Dense (10 neurons, Softmax activation)
 
----
+## run
 
+MNISTclassification.py
 
+## Results
 
-\## 📂 Dataset
+Epoch 1/5
+1688/1688 [==============================] - 4s 2ms/step - loss: 0.2756 - accuracy: 0.9215 - val_loss: 0.1253 - val_accuracy: 0.9653
+Epoch 2/5
+1688/1688 [==============================] - 3s 2ms/step - loss: 0.1202 - accuracy: 0.9645 - val_loss: 0.1032 - val_accuracy: 0.9702
+Epoch 3/5
+1688/1688 [==============================] - 3s 2ms/step - loss: 0.0825 - accuracy: 0.9761 - val_loss: 0.0828 - val_accuracy: 0.9763
+Epoch 4/5
+1688/1688 [==============================] - 3s 2ms/step - loss: 0.0625 - accuracy: 0.9810 - val_loss: 0.0796 - val_accuracy: 0.9770
+Epoch 5/5
+1688/1688 [==============================] - 3s 2ms/step - loss: 0.0469 - accuracy: 0.9855 - val_loss: 0.0849 - val_accuracy: 0.9750
+313/313 [==============================] - 0s 1ms/step - loss: 0.0860 - accuracy: 0.9739
+Test accuracy: 0.9739
 
-
-
-The Iris dataset contains:
-
-\- 150 flower samples
-
-\- 4 features per flower:
-
-&nbsp; - Sepal length
-
-&nbsp; - Sepal width
-
-&nbsp; - Petal length
-
-&nbsp; - Petal width
-
-\- 3 classes:
-
-&nbsp; - Setosa
-
-&nbsp; - Versicolor
-
-&nbsp; - Virginica
-
-
-
----
-
-
-
-\## 🔧 Technologies Used
-
-
-
-\- Python
-
-\- scikit-learn
-
-\- pandas
-
-\- NumPy
-
-
-
----
-
-
-
-\## 🚀 How to Run
-
-
-
-1\. Make sure you have Python installed (Python 3.7+ recommended)
-
-2\. Install the required packages:
-
-```bash
-
-pip install -r requirements.txt
-
-3\. Run the script
-
-    python IrisImageClassification.py
-
-Output:
-
-Confusion Matrix:
- [[10  0  0]
-  [ 0  8  1]
-  [ 0  0 11]]
-
-Classification Report:
-               precision    recall  f1-score   support
-
-           0       1.00      1.00      1.00        10
-           1       1.00      0.89      0.94         9
-           2       0.92      1.00      0.96        11
-
-    accuracy                           0.97        30
-   macro avg       0.97      0.96      0.97        30
-weighted avg       0.97      0.97      0.97        30
-
-Accuracy Score: 0.9666666666666667
+- Achieved ~97% accuracy on the test dataset after 5 epochs.
 
 
