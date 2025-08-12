@@ -1,38 +1,92 @@
-# MNIST Digit Classification with TensorFlow/Keras
+\# MNIST Digit Classification with PyTorch
 
-This project trains a simple neural network to classify handwritten digits from the MNIST dataset.  
-It uses TensorFlow and Keras for model building and Matplotlib for visualizing training progress.
 
-## Dataset
 
-- MNIST: 70,000 grayscale images of handwritten digits (28x28 pixels), labeled 0–9.
-- 60,000 training images, 10,000 test images.
+This project demonstrates how to build, train, and evaluate a simple neural network for handwritten digit classification using the MNIST dataset and PyTorch.
 
-## Model Architecture
 
-- Flatten layer (28x28 → 784)
-- Dense (128 neurons, ReLU activation)
-- Dense (10 neurons, Softmax activation)
 
-## run
+\## Dataset
 
-MNISTclassification.py
 
-## Results
 
-Epoch 1/5
-1688/1688 [==============================] - 4s 2ms/step - loss: 0.2756 - accuracy: 0.9215 - val_loss: 0.1253 - val_accuracy: 0.9653
-Epoch 2/5
-1688/1688 [==============================] - 3s 2ms/step - loss: 0.1202 - accuracy: 0.9645 - val_loss: 0.1032 - val_accuracy: 0.9702
-Epoch 3/5
-1688/1688 [==============================] - 3s 2ms/step - loss: 0.0825 - accuracy: 0.9761 - val_loss: 0.0828 - val_accuracy: 0.9763
-Epoch 4/5
-1688/1688 [==============================] - 3s 2ms/step - loss: 0.0625 - accuracy: 0.9810 - val_loss: 0.0796 - val_accuracy: 0.9770
-Epoch 5/5
-1688/1688 [==============================] - 3s 2ms/step - loss: 0.0469 - accuracy: 0.9855 - val_loss: 0.0849 - val_accuracy: 0.9750
-313/313 [==============================] - 0s 1ms/step - loss: 0.0860 - accuracy: 0.9739
-Test accuracy: 0.9739
+\- MNIST: 70,000 grayscale images of handwritten digits (28x28 pixels).
 
-- Achieved ~97% accuracy on the test dataset after 5 epochs.
+\- 60,000 training samples, 10,000 test samples.
+
+
+
+\## Model Architecture
+
+
+
+\- Input layer: 784 neurons (flattened 28x28 images)
+
+\- Hidden layer: 128 neurons, ReLU activation
+
+\- Output layer: 10 neurons (digits 0–9), raw logits
+
+
+
+\## Run
+
+
+
+mnistImageClassification.py
+
+
+
+\## Results
+
+
+
+Epoch 1, Loss: 553.0703, Accuracy: 91.65%
+
+Epoch 2, Loss: 240.1231, Accuracy: 96.25%
+
+Epoch 3, Loss: 164.8713, Accuracy: 97.36%
+
+Epoch 4, Loss: 122.5274, Accuracy: 97.96%
+
+Epoch 5, Loss: 94.2537, Accuracy: 98.46%
+
+Epoch 6, Loss: 74.1434, Accuracy: 98.79%
+
+Epoch 7, Loss: 59.3168, Accuracy: 99.03%
+
+Epoch 8, Loss: 47.0661, Accuracy: 99.24%
+
+Epoch 9, Loss: 37.3119, Accuracy: 99.38%
+
+Epoch 10, Loss: 30.9340, Accuracy: 99.54%
+
+Epoch 11, Loss: 26.1846, Accuracy: 99.58%
+
+Epoch 12, Loss: 23.2093, Accuracy: 99.62%
+
+Epoch 13, Loss: 17.4211, Accuracy: 99.73%
+
+Epoch 14, Loss: 17.5748, Accuracy: 99.70%
+
+Epoch 15, Loss: 12.4559, Accuracy: 99.80%
+
+Epoch 16, Loss: 15.5060, Accuracy: 99.74%
+
+Epoch 17, Loss: 10.6419, Accuracy: 99.84%
+
+Epoch 18, Loss: 13.5563, Accuracy: 99.75%
+
+Epoch 19, Loss: 9.6611, Accuracy: 99.83%
+
+Epoch 20, Loss: 11.8422, Accuracy: 99.79%
+
+
+
+Test Accuracy: 97.71%
+
+
+
+\- Achieved ~98% accuracy on the MNIST test set after 20 epochs.
+
 
 
